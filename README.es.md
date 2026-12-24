@@ -23,6 +23,14 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/provedores-
 
 Nada de esto se probó con una cuenta o clave: los datos provienen de las páginas públicas de los proveedores; lo que no se pudo confirmar aparece como “no confirmado”.
 
+## Cuánto cuesta
+
+La guía es gratis. Ejecutar la IA en tu computadora con Ollama también: solo necesitas una máquina que aguante. Por internet, la API cobra por uso y pide saldo; alquilar GPU cobra por el tiempo encendida. Los precios de la tabla son del 9 de noviembre de 2026: revísalos en el sitio oficial.
+
+- **🧠 IA:** Ninguna suscripción de IA es obligatoria. En Ollama, el modelo responde en tu computadora, sin límite de plan y sin cobro por uso.
+- **⚙️ Programa, sin IA:** Ollama descarga y ejecuta el modelo en tu máquina, gratis. El costo es tu hardware: el ejemplo más grande pesa 18 GB y pide una GPU de 24 GB.
+- **🔌 Servicio externo:** Venice cobra por uso y pide saldo. abliteration.ai y Featherless tienen planes mensuales. OpenRouter tiene precio por uso. RunPod cobra la GPU por segundo.
+
 ## El proceso, de principio a fin
 
 Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p` / agente

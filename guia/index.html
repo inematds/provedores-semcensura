@@ -193,7 +193,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este guia</span>
   <p>Este guia mostra onde encontrar modelos de IA “sem censura”, ou seja, versões que não recusam pedidos. Serve para quem testa a segurança do próprio sistema, pesquisa ou só quer um assistente que não trave em assunto delicado. Você vê numa tabela os provedores por API, por chat, por GPU alugada e no seu próprio computador, com preço, privacidade declarada e se pedem identidade. Para usar, basta ler; os exemplos pedem uma conta no provedor escolhido ou o Ollama instalado.</p>
 </div></section>
 
@@ -280,6 +280,27 @@
     <div class="card"><h3><svg width="22" height="22"><use href="#i-eye"/></svg>Quero privacidade máxima</h3><p>Local é o único caminho em que você não depende da palavra de ninguém. Se precisar de nuvem, prefira GPU alugada sob seu controle ou os modos E2EE da Venice.</p><span class="go">Vá para: <strong>Local, RunPod ou Venice E2EE</strong></span></div>
   </div>
 </div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia é grátis. Rodar a IA no seu computador com o Ollama também: você só precisa de uma máquina que aguente. Pela internet, a API cobra por uso e pede saldo; alugar GPU cobra pelo tempo ligada. Os preços da tabela são de 9 de novembro de 2026: confira no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Nenhuma assinatura de IA é obrigatória. No Ollama, o modelo responde no seu computador, sem limite de plano e sem cobrança por uso.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O Ollama baixa e roda o modelo na sua máquina, de graça. O custo é o seu hardware: o maior exemplo tem 18 GB e pede GPU de 24 GB.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>Venice cobra por uso e pede saldo. abliteration.ai e Featherless têm planos mensais. OpenRouter tem preço por uso. RunPod cobra a GPU por segundo.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Ler o guia e comparar os provedores na tabela</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Rodar um modelo no seu computador com o Ollama</td><td data-l="Quem faz">⚙️ Ollama</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">o nome depois de <code>ollama run</code></td></tr>
+<tr><td data-l="Etapa">Chamar a Venice pela API, no terminal ou em Python</td><td data-l="Quem faz">🔌 API da Venice</td><td data-l="O que gasta">cobra por uso</td><td data-l="Onde se troca o modelo"><code>model</code></td></tr>
+<tr><td data-l="Etapa">Ligar o modelo numa ferramenta de agente, como o opencode</td><td data-l="Quem faz">🔌 API da Venice ou ⚙️ Ollama local</td><td data-l="O que gasta">cobra por uso na API; grátis no local</td><td data-l="Onde se troca o modelo"><code>models</code>, no arquivo <code>opencode.jsonc</code></td></tr>
+</table></div>
+<p class="cu-n">A chave da Venice fica na variável <code>VENICE_API_KEY</code>, e a assinatura dela não inclui API ilimitada. Se alugar GPU, desligue a máquina ao terminar, porque ela cobra enquanto estiver ligada.</p>
+</div></section>
+
+<!-- SEM-KIT: O repositório só tem a página do guia; os exemplos de código ficam dentro do próprio texto. -->
 
 <section id="guia"><div class="wrap">
   <span class="chip">Passo a passo</span>
